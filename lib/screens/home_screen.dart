@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:fluentui_system_icons/fluentui_system_icons.dart';
 import '../base/res/styles/app_styles.dart';
 import '../base/res/media.dart';
+import '../base/utils/app_routes.dart';
 import '../base/widgets/app_double_text.dart';
 import '../base/widgets/ticket_view.dart';
 import '../base/utils/app_json.dart';
@@ -68,10 +69,7 @@ class HomeScreen extends StatelessWidget {
                 AppDoubleText(
                   bigText: 'Upcoming Flights',
                   smallText: 'View all',
-                  func: () => Navigator.push(
-                    context,
-                    MaterialPageRoute(builder: (context) => const AllTickets()),
-                  ),
+                  func: () => Navigator.pushNamed(context, AppRoutes.allTickets),
                 ),
                 const SizedBox(height: 20),
                 SingleChildScrollView(
@@ -86,7 +84,7 @@ class HomeScreen extends StatelessWidget {
                 AppDoubleText(
                   bigText: 'Hotels',
                   smallText: 'View all',
-                  func: () {},
+                  func: () => Navigator.pushNamed(context, AppRoutes.allTickets),
                 ),
                 const SizedBox(height: 20),
                 SingleChildScrollView(

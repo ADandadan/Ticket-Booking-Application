@@ -1,6 +1,9 @@
 import 'package:fluentui_system_icons/fluentui_system_icons.dart';
 import 'package:flutter/material.dart';
 import 'package:ticket_app/screens/home_screen.dart';
+import 'package:ticket_app/screens/search/search_screen.dart';
+
+import '../screens/ticket/ticket_screen.dart';
 
 class BottomNavBar extends StatefulWidget {
   const new({super.key});
@@ -20,11 +23,11 @@ class _BottomNavBarState extends State<BottomNavBar> {
 
   final appScreens = [
     const HomeScreen(),
-    const Center(child: Text("Search")),
-    const Center(child: Text("Tickets")),
+    const SearchScreen(),
+    const TicketScreen(),
     const Center(child: Text("Profile")),
   ];
-  
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(

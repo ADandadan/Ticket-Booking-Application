@@ -1,16 +1,20 @@
 import 'package:flutter/material.dart';
+import 'package:ticket_app/base/widgets/text-style_fourth.dart';
+import 'package:ticket_app/base/widgets/text_style_third.dart';
 import '../res/styles/app_styles.dart';
 
 class AppColumnTextLayout extends StatelessWidget {
   final String topText;
   final String bottomText;
   final CrossAxisAlignment alignment;
+  final bool? isColor;
 
   const AppColumnTextLayout({
     super.key,
     required this.topText,
     required this.bottomText,
     this.alignment = CrossAxisAlignment.start,
+    this.isColor
   });
 
   @override
@@ -18,14 +22,14 @@ class AppColumnTextLayout extends StatelessWidget {
     return Column(
       crossAxisAlignment: alignment,
       children: [
-        Text(
-          topText,
-          style: AppStyles.headLineStyle3.copyWith(color: Colors.white),
+        TextStyleThird(
+          text: topText,
+          isColor: isColor,
         ),
         const SizedBox(height: 5),
-        Text(
-          bottomText,
-          style: AppStyles.headLineStyle4.copyWith(color: Colors.white),
+        TextStyleForth(
+          text: bottomText,
+          isColor: isColor,
         ),
       ],
     );
