@@ -27,9 +27,9 @@ class Hotel extends StatelessWidget {
             decoration: BoxDecoration(
               color: AppStyles.primaryColor,
               borderRadius: BorderRadius.circular(12),
-              image: const DecorationImage(
+              image: DecorationImage(
                 fit: BoxFit.cover,
-                image: AssetImage(AppMedia.logo),
+                image: AssetImage(AppMedia.baseImage + hotel['image']),
               ),
             ),
           ),

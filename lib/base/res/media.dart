@@ -1,4 +1,4 @@
 class AppMedia {
-  static const _baseImage = "assets/images/";
-  static const logo = '$_baseImage/logo.png';
+  static const baseImage = "assets/images/";
+  static const logo = '$baseImage/logo.png';
 }
