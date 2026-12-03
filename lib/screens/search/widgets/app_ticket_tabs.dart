@@ -12,7 +12,7 @@ class AppTicketTabs extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(50),
-        color: AppStyles.ticketTabColor,
+        color: Colors.white,
       ),
       child: Row(
         children: [

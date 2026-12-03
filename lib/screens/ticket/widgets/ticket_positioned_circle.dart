@@ -9,9 +9,13 @@ class TicketPositionedCircle extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Positioned(
-        left: pos==true?16:null,
-        right: pos==true?null:16,
-        top: 256,
+        left: pos == true
+            ? 16
+            :null,
+        right: pos == true
+            ? null
+            : 16,
+        top: 255,
         child: Container(
           padding: const EdgeInsets.all(3),
           decoration: BoxDecoration(

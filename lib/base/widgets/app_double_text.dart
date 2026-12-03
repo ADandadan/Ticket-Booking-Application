@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ticket_app/screens/all_tickets.dart';
+import 'package:ticket_app/screens/home/all_tickets.dart';
 import '../res/styles/app_styles.dart';
 
 class AppDoubleText extends StatelessWidget {
@@ -21,12 +21,7 @@ class AppDoubleText extends StatelessWidget {
       children: [
         Text(bigText, style: AppStyles.headLineStyle2),
         InkWell(
-          onTap: () {
-            Navigator.pushNamed(
-              context,
-              "/all_tickets",
-            );
-          },
+          onTap: func,
           child: Text(
             smallText,
             style: AppStyles.textStyle.copyWith(color: AppStyles.primaryColor),

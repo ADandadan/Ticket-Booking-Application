@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:fluentui_system_icons/fluentui_system_icons.dart';
-import '../base/res/styles/app_styles.dart';
-import '../base/res/media.dart';
-import '../base/utils/app_routes.dart';
-import '../base/widgets/app_double_text.dart';
-import '../base/widgets/ticket_view.dart';
-import '../base/utils/app_json.dart';
-import '../base/widgets/hotel.dart';
-import 'all_tickets.dart';
+import '../../base/res/styles/app_styles.dart';
+import '../../base/res/media.dart';
+import '../../base/utils/app_routes.dart';
+import '../../base/widgets/app_double_text.dart';
+import '../../base/widgets/ticket_view.dart';
+import '../../base/utils/app_json.dart';
+import '../../base/widgets/hotel.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -84,15 +83,16 @@ class HomeScreen extends StatelessWidget {
                 AppDoubleText(
                   bigText: 'Hotels',
                   smallText: 'View all',
-                  func: () => Navigator.pushNamed(context, AppRoutes.allTickets),
+                  func: () => Navigator.pushNamed(context, AppRoutes.allHotels),
                 ),
                 const SizedBox(height: 20),
                 SingleChildScrollView(
                   scrollDirection: Axis.horizontal,
                   child: Row(
                     children: hotelList
-                        .map((singleHotel) => Hotel(hotel: singleHotel))
-                        .toList(),
+                      .take(2)
+                      .map((singleHotel) => Hotel(hotel: singleHotel))
+                      .toList(),
                   ),
                 ),
               ],
